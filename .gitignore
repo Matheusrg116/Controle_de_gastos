@@ -1,0 +1,8 @@
+backend/bin/
+backend/obj/
+backend/banco.db
+frontend/dist/
+frontend/node_modules/
+.vs/
+*.user
+*.suo
