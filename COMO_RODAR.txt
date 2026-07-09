@@ -1,0 +1,18 @@
+Como rodar o sistema
+
+1. Abra dois terminais no VS Code.
+
+2. No primeiro terminal, rode o back-end:
+cd "C:\Users\Matheus\Documents\meu\Aprendendo\Programa\ControleDeGastos\backend"
+dotnet run
+
+3. No segundo terminal, rode o front-end:
+cd "C:\Users\Matheus\Documents\meu\Aprendendo\Programa\ControleDeGastos\frontend"
+npm run dev
+
+4. Mantenha os dois terminais abertos.
+
+5. No navegador, abra o endereco mostrado pelo front-end.
+
+Observacao
+Se fechar o terminal do back-end, o sistema para de funcionar porque o front-end precisa da API aberta para buscar e salvar os dados.
