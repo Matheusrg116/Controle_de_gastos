@@ -3,11 +3,11 @@ Como rodar o sistema
 1. Abra dois terminais no VS Code.
 
 2. No primeiro terminal, rode o back-end:
-cd "C:\Users\Matheus\Documents\meu\Aprendendo\Programa\ControleDeGastos\backend"
+cd ControleDeGastos\backend
 dotnet run
 
 3. No segundo terminal, rode o front-end:
-cd "C:\Users\Matheus\Documents\meu\Aprendendo\Programa\ControleDeGastos\frontend"
+cd ControleDeGastos\frontend
 npm run dev
 
 4. Mantenha os dois terminais abertos.
